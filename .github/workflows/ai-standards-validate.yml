@@ -25,7 +25,7 @@ jobs:
         run: |
           python scripts/generate_instructions.py
       - name: Upload runtime artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: copilot-runtime
           path: .github/copilot/runtime/
